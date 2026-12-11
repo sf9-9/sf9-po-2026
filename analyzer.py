@@ -6,6 +6,10 @@ STOP_WORDS = {'и', 'в', 'на', 'с', 'по', 'к', 'у', 'о', 'от', 'за'
 def read_file(path):
     with open(path, 'r', encoding='utf-8') as f:
         return f.read()
+    except FileNotFoundError:
+        return ""
+    except Exception as e:
+        raise ValueError(f"Ошибка при чтении файла: {e}")
 
 def count_words(text):
     words = re.findall(r'\b\w+\b', text.lower())
