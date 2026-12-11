@@ -1,5 +1,6 @@
 def read_file(path):
-    pass
+    with open(path, 'r', encoding='utf-8') as f:
+        return f.read()
 
 def count_words(text):
     pass
