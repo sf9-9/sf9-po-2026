@@ -1,12 +1,16 @@
+import re
+
 def read_file(path):
     with open(path, 'r', encoding='utf-8') as f:
         return f.read()
 
 def count_words(text):
-    pass
+    words = re.findall(r'\b\w+\b', text.lower())
+    return len(words)
 
 def count_unique_words(text):
-    pass
+    sentences = re/split(r'[.!?]+', text)
+    return len([s for s in sentences if s.strip()])
 
 def get_top_words(text, n=5):
     pass
