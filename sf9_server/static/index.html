@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <title>Анализатор текста (клиент + сервер)</title>
+  <style>
+    body { font-family: Arial, sans-serif; max-width: 520px; margin: 40px auto; }
+    label { display: block; margin-top: 12px; }
+    textarea, input, select, button { width: 100%; padding: 8px; margin-top: 4px; box-sizing: border-box; }
+    button { margin-top: 16px; }
+    #result { margin-top: 16px; font-weight: bold; white-space: pre-wrap; }
+    #error { margin-top: 8px; color: #c0392b; min-height: 1.2em; }
+  </style>
+</head>
+<body>
+  <h1>Анализатор текста</h1>
+  <form id="analyze-form">
+    <label for="text">Текст *</label>
+    <textarea id="text" rows="6" required></textarea>
+
+    <label for="op">Операция</label>
+    <select id="op">
+      <option value="stats">Статистика (слова, уникальные, предложения)</option>
+      <option value="unique">Уникальные слова</option>
+      <option value="top">Топ-N частых слов</option>
+    </select>
+
+    <label for="n">N (для топ-N, 1–50)</label>
+    <input id="n" type="number" min="1" max="50" value="5">
+
+    <button type="submit">Анализировать</button>
+  </form>
+  <p id="error"></p>
+  <p id="result"></p>
+  <script src="app.js"></script>
+</body>
+</html>

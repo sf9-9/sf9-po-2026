@@ -35,6 +35,16 @@ text = read_file('sample.txt')
 print(count_words(text))
 print(get_top_words(text, 3))
 
+## Как запустить сервер
+
+Серверная часть (проверки на стороне сервера, ПР №9) находится в папке `sf9_server`.
+
+Запуск:
+
+```bash
+cd sf9_server
+python server.py
+
 ## Планы на будущее
 - Добавить поддержку экспорта в CSV;
 - Написать тесты.
